@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03 14:48",
+  "baseline": false,
+  "scanned": 11,
+  "new_count": 3,
+  "items": [
+    {
+      "title": "聚焦服装鞋帽、化妆品，上海各区启动“乐购上海·妆点新春” 消费券",
+      "url": "https://sww.sh.gov.cn/swdt/20261202/3dd64778c48c4b9891d1b7736ef3768f.html",
+      "source": "上海商务委",
+      "region": "上海",
+      "category": "消费券",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "title": "关于2026年上海市汽车以旧换新补贴活动有关事项的温馨提示",
+      "url": "https://sww.sh.gov.cn/swdt/20261203/e0b4dbfcff2c4528804f6bd66887a41e.html",
+      "source": "上海商务委",
+      "region": "上海",
+      "category": "补贴",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    },
+    {
+      "title": "02 2026.12 提示 关于2026年上海市汽车以旧换新补贴活动有关事项的提示 市商务委介绍，2026年我市汽车以旧换新补贴活动已接近尾声，按照商务部关于汽车以旧换新工作部署要求，结合我市工作实际，现将补贴相关事项提示如下：",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261203/fe4d3e3581b746b2b4210b0292ddc901.html",
+      "source": "上海市政府",
+      "region": "上海",
+      "category": "补贴",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03"
+    }
+  ]
+}
