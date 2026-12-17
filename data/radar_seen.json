@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 00:57",
+  "updated_at": "2026-12-17 20:44",
   "items": {
     "5dd36fcd0ef9ed37": {
       "title": "2026江苏消费品以旧换新专栏",
@@ -115,6 +115,15 @@
       "source": "上海商务委",
       "region": "上海",
       "category": "补贴",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17"
+    },
+    "9da4514de6a5bb80": {
+      "title": "跨年迎新消费季：“限定皮肤”加载中！你要的迎新仪式感，原来在这里",
+      "url": "https://sww.sh.gov.cn/swdt/20261217/a03d1906ceae453a845fbc8f57a4ca3e.html",
+      "source": "上海商务委",
+      "region": "上海",
+      "category": "活动",
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17"
     },
