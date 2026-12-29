@@ -1,8 +1,18 @@
 {
   "date": "2026-12-29",
-  "generated_at": "2026-12-29 00:01",
+  "generated_at": "2026-12-29 22:49",
   "baseline": false,
   "scanned": 11,
-  "new_count": 0,
-  "items": []
+  "new_count": 1,
+  "items": [
+    {
+      "title": "上海2026年家电、数码及自主品类购新补贴进入倒计时！",
+      "url": "https://sww.sh.gov.cn/swdt/20261229/66665a64d8b141b2a36477452c591352.html",
+      "source": "上海商务委",
+      "region": "上海",
+      "category": "补贴",
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29"
+    }
+  ]
 }
